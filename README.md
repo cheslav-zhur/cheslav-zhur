@@ -18,16 +18,14 @@ Backend, architecture, AI in production.
 🕵️‍♂️ Looking to join a serious product with a strong team / company.
 
 Interested in:
-
 - 🤖 AI infra, agents
 - 🏙️ Smart city / govtech / public tech
 - 🏥 Medtech / healthcare
+- ⛓️ Web3
 - 🥽 VR, AI avatars
 - 🧰 DevEx & how the company works — AI assistants, observability, processes, automations
-- ⛓️ maybe Web3
 
-📍 Ready for relocation from November 2026
-
+📍 Remote or open for relocation to:
 - 🇸🇬 Singapore
 - 🌊 Gulf area
 - 🇨🇳 China
